@@ -1,0 +1,58 @@
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  border: 1px solid gray;
+  margin-bottom: 12px;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 6px;
+}
+
+.group i {
+  margin-right: 6px;
+  color: dodgerblue;
+}
+
+.group i:last-child {
+  margin-left: 6px;
+  cursor: default; /* eye icon is decorative only */
+}
+
+.remember {
+  margin-bottom: 12px;
+  font-size: 14px;
+  box-shadow:blue;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: dodgerblue;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+fieldset{
+    width: 300px;
+  position:center;
+  box-shadow:0px px 12px gray ;
+  box-decoration:none ;
+  height: 400px;
+}
